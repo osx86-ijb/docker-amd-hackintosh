@@ -373,21 +373,6 @@ brew uninstall docker docker-compose docker-credential-helper colima qemu
 
 ---
 
-## Repo info
-
-**GitHub:** [osx86-ijb/docker-amd-hackintosh](https://github.com/osx86-ijb/docker-amd-hackintosh)  
-**Codeberg:** [youarethecarbontheywanttoreduce/docker-amd-hackintosh](https://codeberg.org/youarethecarbontheywanttoreduce/docker-amd-hackintosh)
-
-### Suggested repo description
-
-> Run Docker on AMD Hackintosh via QEMU + Colima — bypasses Hypervisor.framework entirely using TCG software emulation. No Docker Desktop required.
-
-### Suggested topics/tags
-
-`hackintosh` `amd-hackintosh` `docker` `qemu` `colima` `macos` `osx86` `tcg` `no-docker-desktop` `opencore`
-
----
-
 ## Contributing
 
 Found a bug? Got it working on a different setup? Open an issue or PR. Especially interested in:
